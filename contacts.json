@@ -1,0 +1,325 @@
+{
+  "meta": {
+    "version": "1.0",
+    "totalContacts": 5,
+    "lastSync": "2026-04-23T08:00:00Z",
+    "description": "Digital Contacts Management Database"
+  },
+  "groups": [
+    {
+      "id": "family",
+      "name": "خانواده",
+      "color": "#FF5733",
+      "icon": "users"
+    },
+    {
+      "id": "work",
+      "name": "همکاران",
+      "color": "#3498DB",
+      "icon": "briefcase"
+    },
+    {
+      "id": "friends",
+      "name": "دوستان",
+      "color": "#2ECC71",
+      "icon": "heart"
+    },
+    {
+      "id": "university",
+      "name": "دانشگاه",
+      "color": "#9B59B6",
+      "icon": "book"
+    },
+    {
+      "id": "gym",
+      "name": "باشگاه",
+      "color": "#E67E22",
+      "icon": "activity"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "contact-001",
+      "firstName": "علی",
+      "lastName": "محمدی",
+      "displayName": "علی محمدی",
+      "nickname": "علی جان",
+      "phones": [
+        {
+          "type": "mobile",
+          "number": "+98 912 123 4567",
+          "primary": true
+        },
+        {
+          "type": "work",
+          "number": "+98 21 4321 8765",
+          "primary": false
+        },
+        {
+          "type": "home",
+          "number": "+98 21 2255 3344",
+          "primary": false
+        }
+      ],
+      "emails": [
+        {
+          "type": "personal",
+          "address": "ali.mohammadi@gmail.com",
+          "primary": true
+        },
+        {
+          "type": "work",
+          "address": "a.mohammadi@technovin.com",
+          "primary": false
+        }
+      ],
+      "addresses": [
+        {
+          "type": "home",
+          "street": "خیابان ولیعصر، کوچه بهار، پلاک ۱۲",
+          "city": "تهران",
+          "state": "تهران",
+          "postalCode": "1234567890",
+          "country": "ایران",
+          "primary": true
+        },
+        {
+          "type": "work",
+          "street": "خیابان شریعتی، برج نگین، طبقه ۵",
+          "city": "تهران",
+          "state": "تهران",
+          "postalCode": "9876543210",
+          "country": "ایران",
+          "primary": false
+        }
+      ],
+      "organization": {
+        "company": "شرکت فناوری نوین",
+        "department": "واحد توسعه نرم‌افزار",
+        "title": "مدیر فنی",
+        "website": "https://technovin.com"
+      },
+      "birthday": "1375-05-15",
+      "notes": "دوست دوران دانشگاه. علاقه‌مند به فناوری و برنامه‌نویسی.",
+      "favorite": true,
+      "groups": ["friends", "work", "university"],
+      "photo": "contacts/ali-mohammadi.jpg",
+      "createdAt": "2024-01-20T10:00:00Z",
+      "updatedAt": "2026-04-23T08:00:00Z"
+    },
+    {
+      "id": "contact-002",
+      "firstName": "سارا",
+      "lastName": "احمدی",
+      "displayName": "سارا احمدی",
+      "nickname": "سارا",
+      "phones": [
+        {
+          "type": "mobile",
+          "number": "+98 935 987 6543",
+          "primary": true
+        },
+        {
+          "type": "home",
+          "number": "+98 21 6677 8899",
+          "primary": false
+        }
+      ],
+      "emails": [
+        {
+          "type": "personal",
+          "address": "sara.ahmadi@yahoo.com",
+          "primary": true
+        },
+        {
+          "type": "other",
+          "address": "sara.design@outlook.com",
+          "primary": false
+        }
+      ],
+      "addresses": [
+        {
+          "type": "home",
+          "street": "بلوار کشاورز، خیابان نادری، پلاک ۸",
+          "city": "تهران",
+          "state": "تهران",
+          "postalCode": "1415633411",
+          "country": "ایران",
+          "primary": true
+        }
+      ],
+      "organization": {
+        "company": "استودیو طراحی آرمان",
+        "department": "واحد طراحی گرافیک",
+        "title": "طراح ارشد UI/UX",
+        "website": "https://arman-studio.ir"
+      },
+      "birthday": "1378-02-28",
+      "notes": "طراح خلاق. همکاری در پروژه‌های مشترک.",
+      "favorite": false,
+      "groups": ["work", "friends"],
+      "photo": "contacts/sara-ahmadi.jpg",
+      "createdAt": "2024-02-10T09:30:00Z",
+      "updatedAt": "2026-03-15T14:20:00Z"
+    },
+    {
+      "id": "contact-003",
+      "firstName": "رضا",
+      "lastName": "کریمی",
+      "displayName": "رضا کریمی",
+      "nickname": null,
+      "phones": [
+        {
+          "type": "mobile",
+          "number": "+98 911 555 7890",
+          "primary": true
+        },
+        {
+          "type": "work",
+          "number": "+98 21 8800 4411",
+          "primary": false
+        },
+        {
+          "type": "fax",
+          "number": "+98 21 8800 4412",
+          "primary": false
+        }
+      ],
+      "emails": [
+        {
+          "type": "work",
+          "address": "r.karimi@mapsa.co",
+          "primary": true
+        }
+      ],
+      "addresses": [
+        {
+          "type": "work",
+          "street": "خیابان آزادی، نبش کوی ۱۶، ساختمان مپسا",
+          "city": "تهران",
+          "state": "تهران",
+          "postalCode": "1457813111",
+          "country": "ایران",
+          "primary": true
+        },
+        {
+          "type": "home",
+          "street": "مشهد، بلوار وکیل‌آباد، خیابان ۱۴",
+          "city": "مشهد",
+          "state": "خراسان رضوی",
+          "postalCode": "9185643210",
+          "country": "ایران",
+          "primary": false
+        }
+      ],
+      "organization": {
+        "company": "شرکت مپسا",
+        "department": "واحد فروش و بازاریابی",
+        "title": "مدیر فروش",
+        "website": "https://mapsa.co"
+      },
+      "birthday": "1368-11-03",
+      "notes": "آشنا از نمایشگاه تهران. پیگیری قرارداد همکاری.",
+      "favorite": true,
+      "groups": ["work"],
+      "photo": "contacts/reza-karimi.jpg",
+      "createdAt": "2024-03-05T11:00:00Z",
+      "updatedAt": "2026-01-10T09:45:00Z"
+    },
+    {
+      "id": "contact-004",
+      "firstName": "مریم",
+      "lastName": "حسینی",
+      "displayName": "مریم حسینی",
+      "nickname": "مری",
+      "phones": [
+        {
+          "type": "mobile",
+          "number": "+98 901 234 5678",
+          "primary": true
+        }
+      ],
+      "emails": [
+        {
+          "type": "personal",
+          "address": "maryam.hosseini@gmail.com",
+          "primary": true
+        }
+      ],
+      "addresses": [
+        {
+          "type": "home",
+          "street": "اصفهان، خیابان چهارباغ، کوی گلستان، پلاک ۳",
+          "city": "اصفهان",
+          "state": "اصفهان",
+          "postalCode": "8175943860",
+          "country": "ایران",
+          "primary": true
+        }
+      ],
+      "organization": null,
+      "birthday": "1380-07-20",
+      "notes": "همکلاسی دوران دانشگاه. دانشجوی دکترا در حوزه هوش مصنوعی.",
+      "favorite": false,
+      "groups": ["university", "friends"],
+      "photo": "contacts/maryam-hosseini.jpg",
+      "createdAt": "2024-04-12T16:45:00Z",
+      "updatedAt": "2025-11-20T10:30:00Z"
+    },
+    {
+      "id": "contact-005",
+      "firstName": "حسین",
+      "lastName": "نجفی",
+      "displayName": "حسین نجفی",
+      "nickname": "حسین آقا",
+      "phones": [
+        {
+          "type": "mobile",
+          "number": "+98 936 741 8520",
+          "primary": true
+        },
+        {
+          "type": "home",
+          "number": "+98 31 3322 7766",
+          "primary": false
+        }
+      ],
+      "emails": [
+        {
+          "type": "personal",
+          "address": "hossein.najafi@protonmail.com",
+          "primary": true
+        },
+        {
+          "type": "work",
+          "address": "h.najafi@fitlife.ir",
+          "primary": false
+        }
+      ],
+      "addresses": [
+        {
+          "type": "home",
+          "street": "کرج، مهرشهر، بلوار ارم، پلاک ۵۵",
+          "city": "کرج",
+          "state": "البرز",
+          "postalCode": "3154867321",
+          "country": "ایران",
+          "primary": true
+        }
+      ],
+      "organization": {
+        "company": "باشگاه ورزشی فیت‌لایف",
+        "department": null,
+        "title": "مربی بدنسازی",
+        "website": "https://fitlife.ir"
+      },
+      "birthday": "1372-09-10",
+      "notes": "مربی باشگاه. برنامه تمرینی هر دوشنبه و پنج‌شنبه.",
+      "favorite": false,
+      "groups": ["gym", "friends", "family"],
+      "photo": "contacts/hossein-najafi.jpg",
+      "createdAt": "2024-06-01T08:15:00Z",
+      "updatedAt": "2026-02-28T17:00:00Z"
+    }
+  ]
+}

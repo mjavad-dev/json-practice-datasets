@@ -1,0 +1,35 @@
+[
+    {
+        "id": "cat-001",
+        "name": "برنامه نویسی",
+        "slug": "programming",
+        "description": "مقالات و راهنماهای مربوط به توسعه نرم افزار.",
+        "parent": null,
+        "image": "categories/programming.jpg",
+        "color": "#3498DB",
+        "postsCount": 1,
+        "order": 1
+    },
+    {
+        "id": "cat-002",
+        "name": "JavaScript",
+        "slug": "javascript",
+        "description": "آموزش ها و الگوهای کاربردی JavaScript و اکوسیستم آن.",
+        "parent": "cat-001",
+        "image": "categories/javascript.jpg",
+        "color": "#F7DF1E",
+        "postsCount": 1,
+        "order": 1
+    },
+    {
+        "id": "cat-003",
+        "name": "عملکرد وب",
+        "slug": "web-performance",
+        "description": "مطالب مرتبط با بهینه سازی سرعت و کارایی وب سایت ها و APIها.",
+        "parent": null,
+        "image": "categories/web-performance.jpg",
+        "color": "#27AE60",
+        "postsCount": 1,
+        "order": 2
+    }
+]

@@ -1,0 +1,42 @@
+[
+    {
+        "id": "author-001",
+        "username": "ali_writer",
+        "name": {
+            "first": "علی",
+            "last": "محمدی"
+        },
+        "displayName": "علی محمدی",
+        "email": "ali@blog.com",
+        "bio": "نویسنده و توسعه‌دهنده با تمرکز بر آموزش JavaScript و معماری داده.",
+        "avatar": "authors/ali.jpg",
+        "social": {
+            "twitter": "@ali_writer",
+            "github": "ali-dev",
+            "linkedin": "ali-mohammadi"
+        },
+        "role": "admin",
+        "createdAt": "2023-01-01T00:00:00Z",
+        "postsCount": 2
+    },
+    {
+        "id": "author-002",
+        "username": "sara_editor",
+        "name": {
+            "first": "سارا",
+            "last": "کریمی"
+        },
+        "displayName": "سارا کریمی",
+        "email": "sara@blog.com",
+        "bio": "ویراستار فنی با علاقه به بهینه سازی عملکرد و کیفیت محتوای وب.",
+        "avatar": "authors/sara.jpg",
+        "social": {
+            "twitter": "@sara_editor",
+            "github": "sara-labs",
+            "linkedin": "sara-karimi"
+        },
+        "role": "editor",
+        "createdAt": "2023-03-12T09:30:00Z",
+        "postsCount": 1
+    }
+]

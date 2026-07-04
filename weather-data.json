@@ -1,0 +1,415 @@
+{
+  "location": {
+    "name": "تهران",
+    "nameEn": "Tehran",
+    "country": "ایران",
+    "countryCode": "IR",
+    "region": "استان تهران",
+    "coordinates": {
+      "latitude": 35.6892,
+      "longitude": 51.389
+    },
+    "timezone": "Asia/Tehran",
+    "localTime": "2026-04-23T14:30:00+03:30"
+  },
+  "current": {
+    "timestamp": "2026-04-23T11:00:00Z",
+    "temperature": {
+      "actual": 28,
+      "feelsLike": 31,
+      "min": 18,
+      "max": 33,
+      "unit": "celsius"
+    },
+    "condition": {
+      "code": 1000,
+      "text": "آفتابی",
+      "textEn": "Sunny",
+      "icon": "sunny.svg"
+    },
+    "humidity": 45,
+    "pressure": 1013,
+    "visibility": 10,
+    "uvIndex": 7,
+    "wind": {
+      "speed": 15,
+      "direction": 180,
+      "directionText": "جنوبی",
+      "unit": "kmh"
+    },
+    "airQuality": {
+      "index": 85,
+      "level": "متوسط"
+    }
+  },
+  "hourly": [
+    {
+      "time": "2026-04-23T11:00:00Z",
+      "temperature": 28,
+      "condition": {
+        "code": 1000,
+        "text": "آفتابی",
+        "icon": "sunny.svg"
+      },
+      "humidity": 45,
+      "windSpeed": 15,
+      "chanceOfRain": 0
+    },
+    {
+      "time": "2026-04-23T12:00:00Z",
+      "temperature": 30,
+      "condition": {
+        "code": 1000,
+        "text": "آفتابی",
+        "icon": "sunny.svg"
+      },
+      "humidity": 42,
+      "windSpeed": 14,
+      "chanceOfRain": 0
+    },
+    {
+      "time": "2026-04-23T13:00:00Z",
+      "temperature": 32,
+      "condition": {
+        "code": 1000,
+        "text": "آفتابی",
+        "icon": "sunny.svg"
+      },
+      "humidity": 40,
+      "windSpeed": 16,
+      "chanceOfRain": 0
+    },
+    {
+      "time": "2026-04-23T14:00:00Z",
+      "temperature": 33,
+      "condition": {
+        "code": 1003,
+        "text": "کمی ابری",
+        "icon": "partly-cloudy.svg"
+      },
+      "humidity": 38,
+      "windSpeed": 18,
+      "chanceOfRain": 5
+    },
+    {
+      "time": "2026-04-23T15:00:00Z",
+      "temperature": 33,
+      "condition": {
+        "code": 1003,
+        "text": "کمی ابری",
+        "icon": "partly-cloudy.svg"
+      },
+      "humidity": 38,
+      "windSpeed": 17,
+      "chanceOfRain": 5
+    },
+    {
+      "time": "2026-04-23T16:00:00Z",
+      "temperature": 32,
+      "condition": {
+        "code": 1006,
+        "text": "ابری",
+        "icon": "cloudy.svg"
+      },
+      "humidity": 41,
+      "windSpeed": 20,
+      "chanceOfRain": 15
+    },
+    {
+      "time": "2026-04-23T17:00:00Z",
+      "temperature": 30,
+      "condition": {
+        "code": 1063,
+        "text": "باران خفیف",
+        "icon": "light-rain.svg"
+      },
+      "humidity": 55,
+      "windSpeed": 22,
+      "chanceOfRain": 60
+    },
+    {
+      "time": "2026-04-23T18:00:00Z",
+      "temperature": 27,
+      "condition": {
+        "code": 1063,
+        "text": "باران خفیف",
+        "icon": "light-rain.svg"
+      },
+      "humidity": 62,
+      "windSpeed": 20,
+      "chanceOfRain": 70
+    },
+    {
+      "time": "2026-04-23T19:00:00Z",
+      "temperature": 25,
+      "condition": {
+        "code": 1003,
+        "text": "کمی ابری",
+        "icon": "partly-cloudy-night.svg"
+      },
+      "humidity": 58,
+      "windSpeed": 15,
+      "chanceOfRain": 30
+    },
+    {
+      "time": "2026-04-23T20:00:00Z",
+      "temperature": 23,
+      "condition": {
+        "code": 1000,
+        "text": "آفتابی",
+        "icon": "clear-night.svg"
+      },
+      "humidity": 54,
+      "windSpeed": 12,
+      "chanceOfRain": 10
+    },
+    {
+      "time": "2026-04-23T21:00:00Z",
+      "temperature": 22,
+      "condition": {
+        "code": 1000,
+        "text": "صاف",
+        "icon": "clear-night.svg"
+      },
+      "humidity": 52,
+      "windSpeed": 10,
+      "chanceOfRain": 5
+    },
+    {
+      "time": "2026-04-23T22:00:00Z",
+      "temperature": 20,
+      "condition": {
+        "code": 1000,
+        "text": "صاف",
+        "icon": "clear-night.svg"
+      },
+      "humidity": 50,
+      "windSpeed": 9,
+      "chanceOfRain": 0
+    }
+  ],
+  "daily": [
+    {
+      "date": "2026-04-23",
+      "dayName": "پنج‌شنبه",
+      "temperature": {
+        "min": 18,
+        "max": 33,
+        "avg": 25,
+        "unit": "celsius"
+      },
+      "condition": {
+        "code": 1063,
+        "text": "باران خفیف احتمالی",
+        "icon": "light-rain.svg"
+      },
+      "sunrise": "06:08",
+      "sunset": "19:47",
+      "moonPhase": "هلال رو به رشد",
+      "humidity": 50,
+      "chanceOfRain": 60,
+      "uvIndex": 7
+    },
+    {
+      "date": "2026-04-24",
+      "dayName": "جمعه",
+      "temperature": {
+        "min": 16,
+        "max": 28,
+        "avg": 22,
+        "unit": "celsius"
+      },
+      "condition": {
+        "code": 1006,
+        "text": "ابری",
+        "icon": "cloudy.svg"
+      },
+      "sunrise": "06:07",
+      "sunset": "19:48",
+      "moonPhase": "هلال رو به رشد",
+      "humidity": 55,
+      "chanceOfRain": 35,
+      "uvIndex": 5
+    },
+    {
+      "date": "2026-04-25",
+      "dayName": "شنبه",
+      "temperature": {
+        "min": 15,
+        "max": 26,
+        "avg": 20,
+        "unit": "celsius"
+      },
+      "condition": {
+        "code": 1003,
+        "text": "کمی ابری",
+        "icon": "partly-cloudy.svg"
+      },
+      "sunrise": "06:06",
+      "sunset": "19:49",
+      "moonPhase": "ماه نیمه",
+      "humidity": 48,
+      "chanceOfRain": 15,
+      "uvIndex": 6
+    },
+    {
+      "date": "2026-04-26",
+      "dayName": "یک‌شنبه",
+      "temperature": {
+        "min": 17,
+        "max": 30,
+        "avg": 23,
+        "unit": "celsius"
+      },
+      "condition": {
+        "code": 1000,
+        "text": "آفتابی",
+        "icon": "sunny.svg"
+      },
+      "sunrise": "06:05",
+      "sunset": "19:50",
+      "moonPhase": "ماه نیمه",
+      "humidity": 42,
+      "chanceOfRain": 5,
+      "uvIndex": 8
+    },
+    {
+      "date": "2026-04-27",
+      "dayName": "دوشنبه",
+      "temperature": {
+        "min": 18,
+        "max": 32,
+        "avg": 25,
+        "unit": "celsius"
+      },
+      "condition": {
+        "code": 1000,
+        "text": "آفتابی",
+        "icon": "sunny.svg"
+      },
+      "sunrise": "06:04",
+      "sunset": "19:51",
+      "moonPhase": "ماه محدب",
+      "humidity": 40,
+      "chanceOfRain": 0,
+      "uvIndex": 9
+    },
+    {
+      "date": "2026-04-28",
+      "dayName": "سه‌شنبه",
+      "temperature": {
+        "min": 20,
+        "max": 35,
+        "avg": 27,
+        "unit": "celsius"
+      },
+      "condition": {
+        "code": 1000,
+        "text": "آفتابی",
+        "icon": "sunny.svg"
+      },
+      "sunrise": "06:03",
+      "sunset": "19:52",
+      "moonPhase": "ماه محدب",
+      "humidity": 38,
+      "chanceOfRain": 0,
+      "uvIndex": 10
+    },
+    {
+      "date": "2026-04-29",
+      "dayName": "چهارشنبه",
+      "temperature": {
+        "min": 21,
+        "max": 36,
+        "avg": 28,
+        "unit": "celsius"
+      },
+      "condition": {
+        "code": 1087,
+        "text": "رعد و برق احتمالی",
+        "icon": "thunderstorm.svg"
+      },
+      "sunrise": "06:02",
+      "sunset": "19:53",
+      "moonPhase": "ماه کامل",
+      "humidity": 52,
+      "chanceOfRain": 45,
+      "uvIndex": 6
+    }
+  ],
+  "alerts": [
+    {
+      "id": "alert-001",
+      "type": "heat",
+      "severity": "warning",
+      "title": "هشدار گرمای شدید",
+      "description": "دمای هوا در روزهای سه‌شنبه و چهارشنبه از ۳۵ درجه سانتیگراد فراتر می‌رود. از قرار گرفتن طولانی مدت در معرض آفتاب مستقیم خودداری کنید و مصرف آب را افزایش دهید.",
+      "startTime": "2026-04-28T06:00:00Z",
+      "endTime": "2026-04-29T18:00:00Z",
+      "source": "سازمان هواشناسی کشور"
+    }
+  ],
+  "savedLocations": [
+    {
+      "id": "loc-001",
+      "name": "تهران",
+      "nameEn": "Tehran",
+      "country": "ایران",
+      "countryCode": "IR",
+      "coordinates": {
+        "latitude": 35.6892,
+        "longitude": 51.389
+      },
+      "isDefault": true,
+      "addedAt": "2026-01-01T00:00:00Z"
+    },
+    {
+      "id": "loc-002",
+      "name": "اصفهان",
+      "nameEn": "Isfahan",
+      "country": "ایران",
+      "countryCode": "IR",
+      "coordinates": {
+        "latitude": 32.6546,
+        "longitude": 51.668
+      },
+      "isDefault": false,
+      "addedAt": "2026-01-05T00:00:00Z"
+    },
+    {
+      "id": "loc-003",
+      "name": "شیراز",
+      "nameEn": "Shiraz",
+      "country": "ایران",
+      "countryCode": "IR",
+      "coordinates": {
+        "latitude": 29.5918,
+        "longitude": 52.5837
+      },
+      "isDefault": false,
+      "addedAt": "2026-02-10T00:00:00Z"
+    }
+  ],
+  "settings": {
+    "units": {
+      "temperature": "celsius",
+      "windSpeed": "kmh",
+      "pressure": "hPa",
+      "distance": "km"
+    },
+    "language": "fa",
+    "timeFormat": "24h",
+    "notifications": {
+      "enabled": true,
+      "dailyForecast": {
+        "enabled": true,
+        "time": "07:00"
+      },
+      "severeWeather": true,
+      "rainAlert": true
+    },
+    "theme": "auto",
+    "defaultLocation": "loc-001"
+  },
+  "lastUpdated": "2026-04-23T11:00:00Z"
+}

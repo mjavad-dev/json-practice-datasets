@@ -1,0 +1,37 @@
+[
+    {
+        "id": "tag-001",
+        "name": "JSON",
+        "slug": "json",
+        "description": "مطالب مرتبط با ساختار داده JSON و کاربردهای آن.",
+        "postsCount": 1
+    },
+    {
+        "id": "tag-002",
+        "name": "JavaScript",
+        "slug": "javascript",
+        "description": "مقالات و آموزش های مرتبط با JavaScript.",
+        "postsCount": 1
+    },
+    {
+        "id": "tag-003",
+        "name": "Node.js",
+        "slug": "nodejs",
+        "description": "محتواهای تخصصی مرتبط با Node.js و توسعه سمت سرور.",
+        "postsCount": 1
+    },
+    {
+        "id": "tag-004",
+        "name": "Performance",
+        "slug": "performance",
+        "description": "تکنیک های سنجش و بهینه سازی عملکرد برنامه ها.",
+        "postsCount": 2
+    },
+    {
+        "id": "tag-005",
+        "name": "Architecture",
+        "slug": "architecture",
+        "description": "الگوهای طراحی و معماری سیستم برای پروژه های واقعی.",
+        "postsCount": 2
+    }
+]

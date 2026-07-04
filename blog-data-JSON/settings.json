@@ -1,0 +1,23 @@
+{
+    "site": {
+        "title": "Tech Blog فارسی",
+        "description": "پلتفرم انتشار محتوای آموزشی درباره برنامه نویسی، معماری نرم افزار و عملکرد وب.",
+        "language": "fa-IR",
+        "baseUrl": "https://example-blog.com"
+    },
+    "posts": {
+        "postsPerPage": 10,
+        "defaultStatus": "draft",
+        "defaultVisibility": "public"
+    },
+    "comments": {
+        "enabled": true,
+        "moderationRequired": true,
+        "maxDepth": 3
+    },
+    "seo": {
+        "defaultMetaTitle": "Tech Blog فارسی",
+        "defaultMetaDescription": "مقالات تخصصی درباره توسعه وب، JSON، معماری داده و بهینه سازی عملکرد.",
+        "defaultOgImage": "site/og-default.jpg"
+    }
+}

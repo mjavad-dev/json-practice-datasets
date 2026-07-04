@@ -1,0 +1,77 @@
+[
+    {
+        "id": "comment-001",
+        "postId": "post-001",
+        "parentId": null,
+        "author": {
+            "name": "رضا کریمی",
+            "email": "reza@email.com",
+            "website": "https://reza.dev",
+            "avatar": "https://gravatar.com/avatar/reza"
+        },
+        "content": "مقاله بسیار مفیدی بود و مثال ها کاملا روشن بودند.",
+        "status": "approved",
+        "createdAt": "2026-04-10T12:10:00Z",
+        "likes": 5
+    },
+    {
+        "id": "comment-002",
+        "postId": "post-001",
+        "parentId": "comment-001",
+        "author": {
+            "name": "مینا احمدی",
+            "email": "mina@email.com",
+            "website": "https://mina.blog",
+            "avatar": "https://gravatar.com/avatar/mina"
+        },
+        "content": "من هم از بخش JSON.parse خیلی استفاده کردم. ممنون برای توضیح دقیق.",
+        "status": "approved",
+        "createdAt": "2026-04-10T13:05:00Z",
+        "likes": 2
+    },
+    {
+        "id": "comment-003",
+        "postId": "post-001",
+        "parentId": "comment-001",
+        "author": {
+            "name": "علی محمدی",
+            "email": "ali@blog.com",
+            "website": "https://blog.com/authors/ali-writer",
+            "avatar": "authors/ali.jpg"
+        },
+        "content": "خوشحالم که مقاله مفید بوده. در نسخه بعدی مثال های بیشتری هم اضافه می کنم.",
+        "status": "approved",
+        "createdAt": "2026-04-10T14:20:00Z",
+        "likes": 4
+    },
+    {
+        "id": "comment-004",
+        "postId": "post-002",
+        "parentId": null,
+        "author": {
+            "name": "حسین رضایی",
+            "email": "hossein@email.com",
+            "website": "https://hossein.dev",
+            "avatar": "https://gravatar.com/avatar/hossein"
+        },
+        "content": "بخش مربوط به کش برای APIها خیلی کاربردی بود. اگر درباره Redis هم بنویسید عالی می شود.",
+        "status": "approved",
+        "createdAt": "2026-04-14T16:40:00Z",
+        "likes": 3
+    },
+    {
+        "id": "comment-005",
+        "postId": "post-003",
+        "parentId": null,
+        "author": {
+            "name": "نرگس موسوی",
+            "email": "narges@email.com",
+            "website": "https://narges.design",
+            "avatar": "https://gravatar.com/avatar/narges"
+        },
+        "content": "این نمونه برای شروع طراحی دیتای CMS خیلی کمک کننده است.",
+        "status": "pending",
+        "createdAt": "2026-04-18T10:30:00Z",
+        "likes": 0
+    }
+]

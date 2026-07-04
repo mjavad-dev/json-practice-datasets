@@ -1,0 +1,441 @@
+{
+  "products": [
+    {
+      "id": "PRD-001",
+      "name": "گوشی موبایل Samsung Galaxy S24",
+      "brand": "Samsung",
+      "slug": "samsung-galaxy-s24",
+      "description": "گوشی هوشمند پرچم‌دار سامسونگ با نمایشگر Dynamic AMOLED 2X و قابلیت‌های هوش مصنوعی Galaxy AI",
+      "price": 48500000,
+      "originalPrice": 54000000,
+      "discount": 10,
+      "currency": "IRR",
+      "inStock": true,
+      "stockCount": 32,
+      "lowStockThreshold": 5,
+      "category": {
+        "id": "CAT-001",
+        "name": "گوشی موبایل",
+        "parent": {
+          "id": "CAT-000",
+          "name": "دیجیتال"
+        }
+      },
+      "images": [
+        {
+          "url": "https://example.com/products/galaxy-s24-front.jpg",
+          "alt": "نمای جلوی Samsung Galaxy S24",
+          "isPrimary": true
+        },
+        {
+          "url": "https://example.com/products/galaxy-s24-back.jpg",
+          "alt": "نمای پشت Samsung Galaxy S24",
+          "isPrimary": false
+        },
+        {
+          "url": "https://example.com/products/galaxy-s24-side.jpg",
+          "alt": "نمای کناری Samsung Galaxy S24",
+          "isPrimary": false
+        }
+      ],
+      "thumbnail": "https://example.com/products/galaxy-s24-thumb.jpg",
+      "specifications": {
+        "general": {
+          "brand": "Samsung",
+          "model": "Galaxy S24",
+          "color": "مشکی Onyx",
+          "weight": "167g",
+          "dimensions": "147 x 70.6 x 7.6 mm"
+        },
+        "display": {
+          "size": "6.2 inch",
+          "type": "Dynamic AMOLED 2X",
+          "resolution": "2340 x 1080",
+          "refreshRate": "120Hz"
+        },
+        "performance": {
+          "chipset": "Exynos 2400",
+          "ram": "8GB",
+          "storage": "256GB"
+        },
+        "camera": {
+          "main": "50MP",
+          "ultraWide": "12MP",
+          "telephoto": "10MP",
+          "front": "12MP"
+        },
+        "battery": {
+          "capacity": "4000mAh",
+          "fastCharging": "25W",
+          "wirelessCharging": true
+        },
+        "connectivity": {
+          "network": "5G",
+          "wifi": "Wi-Fi 6E",
+          "bluetooth": "5.3",
+          "usb": "Type-C"
+        },
+        "os": "Android 14 - One UI 6.1"
+      },
+      "rating": {
+        "average": 4.6,
+        "count": 412,
+        "distribution": {
+          "5": 298,
+          "4": 82,
+          "3": 20,
+          "2": 8,
+          "1": 4
+        }
+      },
+      "reviewsCount": 156,
+      "tags": ["موبایل", "سامسونگ", "پرچم‌دار", "5G"],
+      "createdAt": "2024-01-15",
+      "updatedAt": "2024-01-20"
+    },
+    {
+      "id": "PRD-002",
+      "name": "لپ‌تاپ ASUS ZenBook 14 OLED",
+      "brand": "ASUS",
+      "slug": "asus-zenbook-14-oled",
+      "description": "لپ‌تاپ فوق‌سبک ASUS با نمایشگر OLED و پردازنده Intel Core Ultra 7 مناسب برای کاربران حرفه‌ای",
+      "price": 72000000,
+      "originalPrice": 85000000,
+      "discount": 15,
+      "currency": "IRR",
+      "inStock": true,
+      "stockCount": 18,
+      "lowStockThreshold": 3,
+      "category": {
+        "id": "CAT-002",
+        "name": "لپ‌تاپ",
+        "parent": {
+          "id": "CAT-000",
+          "name": "دیجیتال"
+        }
+      },
+      "images": [
+        {
+          "url": "https://example.com/products/zenbook-14-open.jpg",
+          "alt": "نمای باز لپ‌تاپ ASUS ZenBook 14",
+          "isPrimary": true
+        },
+        {
+          "url": "https://example.com/products/zenbook-14-closed.jpg",
+          "alt": "نمای بسته لپ‌تاپ ASUS ZenBook 14",
+          "isPrimary": false
+        }
+      ],
+      "thumbnail": "https://example.com/products/zenbook-14-thumb.jpg",
+      "specifications": {
+        "general": {
+          "brand": "ASUS",
+          "model": "ZenBook 14 UX3405",
+          "color": "خاکستری Ponder Blue",
+          "weight": "1.28kg",
+          "dimensions": "312 x 220 x 14.9 mm"
+        },
+        "display": {
+          "size": "14 inch",
+          "type": "OLED",
+          "resolution": "2880 x 1800",
+          "refreshRate": "120Hz",
+          "touchscreen": false
+        },
+        "performance": {
+          "processor": "Intel Core Ultra 7 155H",
+          "ram": "16GB LPDDR5X",
+          "storage": "1TB NVMe SSD",
+          "graphics": "Intel Arc Graphics"
+        },
+        "battery": {
+          "capacity": "75Wh",
+          "life": "up to 13 hours",
+          "fastCharging": "65W USB-C"
+        },
+        "connectivity": {
+          "wifi": "Wi-Fi 6E",
+          "bluetooth": "5.3",
+          "ports": "2x Thunderbolt 4, 1x USB-A 3.2, HDMI 2.1, 3.5mm jack"
+        },
+        "os": "Windows 11 Home"
+      },
+      "rating": {
+        "average": 4.8,
+        "count": 187,
+        "distribution": {
+          "5": 152,
+          "4": 28,
+          "3": 5,
+          "2": 1,
+          "1": 1
+        }
+      },
+      "reviewsCount": 92,
+      "tags": ["لپ‌تاپ", "ASUS", "OLED", "اولترابوک"],
+      "createdAt": "2024-01-16",
+      "updatedAt": "2024-01-20"
+    },
+    {
+      "id": "PRD-003",
+      "name": "تبلت Apple iPad Air M2",
+      "brand": "Apple",
+      "slug": "apple-ipad-air-m2",
+      "description": "تبلت iPad Air با تراشه قدرتمند M2 و نمایشگر Liquid Retina مناسب برای طراحی و بهره‌وری",
+      "price": 39500000,
+      "originalPrice": 42000000,
+      "discount": 6,
+      "currency": "IRR",
+      "inStock": true,
+      "stockCount": 24,
+      "lowStockThreshold": 5,
+      "category": {
+        "id": "CAT-003",
+        "name": "تبلت",
+        "parent": {
+          "id": "CAT-000",
+          "name": "دیجیتال"
+        }
+      },
+      "images": [
+        {
+          "url": "https://example.com/products/ipad-air-front.jpg",
+          "alt": "نمای جلوی iPad Air M2",
+          "isPrimary": true
+        },
+        {
+          "url": "https://example.com/products/ipad-air-back.jpg",
+          "alt": "نمای پشت iPad Air M2",
+          "isPrimary": false
+        }
+      ],
+      "thumbnail": "https://example.com/products/ipad-air-thumb.jpg",
+      "specifications": {
+        "general": {
+          "brand": "Apple",
+          "model": "iPad Air (M2, 2024)",
+          "color": "Space Gray",
+          "weight": "462g",
+          "dimensions": "247.6 x 178.5 x 6.1 mm"
+        },
+        "display": {
+          "size": "11 inch",
+          "type": "Liquid Retina IPS LCD",
+          "resolution": "2360 x 1640",
+          "refreshRate": "60Hz"
+        },
+        "performance": {
+          "chipset": "Apple M2",
+          "ram": "8GB",
+          "storage": "256GB"
+        },
+        "camera": {
+          "main": "12MP Wide",
+          "front": "12MP Ultra Wide (Landscape)"
+        },
+        "battery": {
+          "life": "up to 10 hours",
+          "chargingPort": "USB-C"
+        },
+        "connectivity": {
+          "wifi": "Wi-Fi 6E",
+          "bluetooth": "5.3",
+          "cellular": "optional 5G"
+        },
+        "os": "iPadOS 17",
+        "pencilSupport": "Apple Pencil Pro, Apple Pencil (USB-C)"
+      },
+      "rating": {
+        "average": 4.7,
+        "count": 298,
+        "distribution": {
+          "5": 220,
+          "4": 55,
+          "3": 15,
+          "2": 5,
+          "1": 3
+        }
+      },
+      "reviewsCount": 134,
+      "tags": ["تبلت", "اپل", "iPad", "M2"],
+      "createdAt": "2024-01-17",
+      "updatedAt": "2024-01-20"
+    },
+    {
+      "id": "PRD-004",
+      "name": "ساعت هوشمند Apple Watch Series 9",
+      "brand": "Apple",
+      "slug": "apple-watch-series-9",
+      "description": "ساعت هوشمند اپل با تراشه S9 و قابلیت Double Tap برای کنترل بدون لمس نمایشگر",
+      "price": 28900000,
+      "originalPrice": 32000000,
+      "discount": 10,
+      "currency": "IRR",
+      "inStock": true,
+      "stockCount": 41,
+      "lowStockThreshold": 8,
+      "category": {
+        "id": "CAT-004",
+        "name": "ساعت هوشمند",
+        "parent": {
+          "id": "CAT-000",
+          "name": "دیجیتال"
+        }
+      },
+      "images": [
+        {
+          "url": "https://example.com/products/watch-s9-front.jpg",
+          "alt": "نمای جلوی Apple Watch Series 9",
+          "isPrimary": true
+        },
+        {
+          "url": "https://example.com/products/watch-s9-side.jpg",
+          "alt": "نمای کناری Apple Watch Series 9",
+          "isPrimary": false
+        }
+      ],
+      "thumbnail": "https://example.com/products/watch-s9-thumb.jpg",
+      "specifications": {
+        "general": {
+          "brand": "Apple",
+          "model": "Watch Series 9",
+          "caseSize": "45mm",
+          "caseMaterial": "آلومینیوم",
+          "color": "Midnight",
+          "weight": "38.7g"
+        },
+        "display": {
+          "type": "LTPO OLED Always-On Retina",
+          "brightness": "2000 nits",
+          "resolution": "396 x 484"
+        },
+        "performance": {
+          "chipset": "Apple S9 SiP",
+          "storage": "64GB"
+        },
+        "health": {
+          "heartRateMonitor": true,
+          "ecg": true,
+          "bloodOxygen": true,
+          "temperatureSensor": true,
+          "sleepTracking": true
+        },
+        "battery": {
+          "life": "up to 18 hours",
+          "fastCharging": true
+        },
+        "connectivity": {
+          "wifi": "Wi-Fi 4",
+          "bluetooth": "5.3",
+          "gps": true,
+          "cellular": "optional"
+        },
+        "waterResistance": "50m (WR50)",
+        "os": "watchOS 10"
+      },
+      "rating": {
+        "average": 4.5,
+        "count": 356,
+        "distribution": {
+          "5": 230,
+          "4": 85,
+          "3": 25,
+          "2": 10,
+          "1": 6
+        }
+      },
+      "reviewsCount": 178,
+      "tags": ["ساعت هوشمند", "اپل", "سلامتی", "ورزشی"],
+      "createdAt": "2024-01-18",
+      "updatedAt": "2024-01-20"
+    },
+    {
+      "id": "PRD-005",
+      "name": "هندزفری Apple AirPods Pro 2 (USB-C)",
+      "brand": "Apple",
+      "slug": "apple-airpods-pro-2-usbc",
+      "description": "هندزفری بی‌سیم AirPods Pro نسل دوم با تراشه H2، حذف نویز فعال و کیس شارژ USB-C",
+      "price": 18500000,
+      "originalPrice": 21000000,
+      "discount": 12,
+      "currency": "IRR",
+      "inStock": true,
+      "stockCount": 67,
+      "lowStockThreshold": 10,
+      "category": {
+        "id": "CAT-005",
+        "name": "هدفون و هندزفری",
+        "parent": {
+          "id": "CAT-006",
+          "name": "لوازم جانبی"
+        }
+      },
+      "images": [
+        {
+          "url": "https://example.com/products/airpods-pro-case.jpg",
+          "alt": "کیس شارژ AirPods Pro 2",
+          "isPrimary": true
+        },
+        {
+          "url": "https://example.com/products/airpods-pro-buds.jpg",
+          "alt": "ایربادهای AirPods Pro 2",
+          "isPrimary": false
+        }
+      ],
+      "thumbnail": "https://example.com/products/airpods-pro-thumb.jpg",
+      "specifications": {
+        "general": {
+          "brand": "Apple",
+          "model": "AirPods Pro 2 (USB-C)",
+          "color": "سفید",
+          "weight": "5.3g (هر ایرباد)",
+          "caseWeight": "50.8g"
+        },
+        "audio": {
+          "chipset": "Apple H2",
+          "driver": "Custom high-excursion driver",
+          "noiseCancel": true,
+          "transparencyMode": true,
+          "adaptiveAudio": true,
+          "spatialAudio": true
+        },
+        "battery": {
+          "earbudsLife": "6 hours (ANC on)",
+          "totalWithCase": "30 hours",
+          "chargingCase": "USB-C / MagSafe / Qi Wireless",
+          "quickCharge": "5 min = 1 hour"
+        },
+        "connectivity": {
+          "bluetooth": "5.3",
+          "range": "up to 10m"
+        },
+        "waterResistance": "IP54",
+        "controls": "Touch control (Force Sensor)",
+        "compatibility": "iOS 16.1+, iPadOS 16.1+, macOS 13+"
+      },
+      "rating": {
+        "average": 4.8,
+        "count": 524,
+        "distribution": {
+          "5": 412,
+          "4": 82,
+          "3": 20,
+          "2": 6,
+          "1": 4
+        }
+      },
+      "reviewsCount": 245,
+      "tags": ["هندزفری", "اپل", "بی‌سیم", "نویز کنسلینگ"],
+      "createdAt": "2024-01-19",
+      "updatedAt": "2024-01-20"
+    }
+  ],
+  "meta": {
+    "totalProducts": 5,
+    "currency": "IRR",
+    "language": "fa",
+    "version": "1.0.0",
+    "lastUpdated": "2024-01-20",
+    "generatedBy": "Online Shop Database Project"
+  }
+}
